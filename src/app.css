@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Islamic Theme Variables */
+:root {
+  --islamic-green: #0d8b5a;
+  --islamic-gold: #d4af37;
+  --islamic-dark-green: #065a3a;
+  --islamic-light-green: #e8f5e8;
+  --islamic-blue: #2563eb;
+  --islamic-navy: #1e3a8a;
+}
+
+/* Custom Font Classes */
+.font-amiri {
+  font-family: 'Amiri', serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Islamic Pattern Background */
+.islamic-pattern {
+  background-image: 
+    radial-gradient(circle at 25px 25px, rgba(13, 139, 90, 0.1) 2px, transparent 2px),
+    radial-gradient(circle at 75px 75px, rgba(212, 175, 55, 0.1) 2px, transparent 2px);
+  background-size: 100px 100px;
+}
+
+/* Prayer Times Animation */
+@keyframes pulse-islamic {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-islamic {
+  animation: pulse-islamic 2s ease-in-out infinite;
+}
+
+/* Geometric Islamic Borders */
+.border-islamic {
+  border: 2px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(45deg, var(--islamic-green), var(--islamic-gold)) border-box;
+}
+
+/* Glowing Effect for Special Elements */
+.glow-islamic {
+  box-shadow: 0 0 20px rgba(13, 139, 90, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(13, 139, 90, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--islamic-green);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--islamic-dark-green);
+}
