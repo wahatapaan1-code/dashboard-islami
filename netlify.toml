@@ -1,3 +1,8 @@
 [build]
   command = "npm run build"
   publish = ".netlify/build"
+
+[functions]
+  node_bundler = "esbuild"
+  directory = ".netlify/functions-internal"
+  included_files = [".netlify/server/**"]
